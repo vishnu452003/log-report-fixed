@@ -1,0 +1,15 @@
+=============== test session starts ===============
+collected 4 items
+
+tests/test_outputs.py::test_report_is_valid_json_object_with_required_keys F
+tests/test_outputs.py::test_total_requests_matches_log F
+tests/test_outputs.py::test_unique_ips_matches_log F
+tests/test_outputs.py::test_top_path_matches_log F
+
+==================== short test summary info ====================
+FAILED tests/test_outputs.py::test_report_is_valid_json_object_with_required_keys - no report.json found at /app/report.json
+FAILED tests/test_outputs.py::test_total_requests_matches_log - no report.json found at /app/report.json
+FAILED tests/test_outputs.py::test_unique_ips_matches_log - no report.json found at /app/report.json
+FAILED tests/test_outputs.py::test_top_path_matches_log - no report.json found at /app/report.json
+
+=============== 0 passed, 4 failed in 0.00s ===============

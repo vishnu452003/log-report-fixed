@@ -1,0 +1,44 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "8.4.1"
+    },
+    "summary": {
+      "tests": 4,
+      "passed": 3,
+      "failed": 1,
+      "pending": 0,
+      "skipped": 0,
+      "other": 0,
+      "start": 1783011774796,
+      "stop": 1783011774797
+    },
+    "tests": [
+      {
+        "name": "test_report_is_valid_json_object_with_required_keys",
+        "status": "passed",
+        "duration": 0,
+        "message": ""
+      },
+      {
+        "name": "test_total_requests_matches_log",
+        "status": "failed",
+        "duration": 0,
+        "message": "expected total_requests=6, got 7"
+      },
+      {
+        "name": "test_unique_ips_matches_log",
+        "status": "passed",
+        "duration": 0,
+        "message": ""
+      },
+      {
+        "name": "test_top_path_matches_log",
+        "status": "passed",
+        "duration": 0,
+        "message": ""
+      }
+    ]
+  }
+}

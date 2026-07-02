@@ -1,0 +1,44 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "8.4.1"
+    },
+    "summary": {
+      "tests": 4,
+      "passed": 0,
+      "failed": 4,
+      "pending": 0,
+      "skipped": 0,
+      "other": 0,
+      "start": 1783011754289,
+      "stop": 1783011754289
+    },
+    "tests": [
+      {
+        "name": "test_report_is_valid_json_object_with_required_keys",
+        "status": "failed",
+        "duration": 0,
+        "message": "no report.json found at /app/report.json"
+      },
+      {
+        "name": "test_total_requests_matches_log",
+        "status": "failed",
+        "duration": 0,
+        "message": "no report.json found at /app/report.json"
+      },
+      {
+        "name": "test_unique_ips_matches_log",
+        "status": "failed",
+        "duration": 0,
+        "message": "no report.json found at /app/report.json"
+      },
+      {
+        "name": "test_top_path_matches_log",
+        "status": "failed",
+        "duration": 0,
+        "message": "no report.json found at /app/report.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+=============== test session starts ===============
+collected 4 items
+
+tests/test_outputs.py::test_report_is_valid_json_object_with_required_keys .
+tests/test_outputs.py::test_total_requests_matches_log F
+tests/test_outputs.py::test_unique_ips_matches_log .
+tests/test_outputs.py::test_top_path_matches_log .
+
+==================== short test summary info ====================
+PASSED tests/test_outputs.py::test_report_is_valid_json_object_with_required_keys - Criterion 1 (instruction.md): 'Save your findings' as a single JSON
+    object at /app/report.json, containing exactly the keys
+    total_requests, unique_ips, top_path.
+FAILED tests/test_outputs.py::test_total_requests_matches_log - expected total_requests=6, got 7
+PASSED tests/test_outputs.py::test_unique_ips_matches_log - Criterion 3 (instruction.md): 'the clients involved' ->
+    unique_ips must equal the count of distinct client IP addresses
+    (first whitespace-delimited field of each log line).
+PASSED tests/test_outputs.py::test_top_path_matches_log - Criterion 4 (instruction.md): 'which pages were popular' ->
+    top_path must equal the request path with the highest number of
+    requests (ties broken by first occurrence in the log).
+
+=============== 3 passed, 1 failed in 0.00s ===============
